@@ -31,6 +31,10 @@ I'm passionate about exploring technology, solving real-world problems, and buil
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kevinmendis-dev&show_icons=true&include_all_commits=false&theme=github_dark&hide_border=true)
+## 📊 GitHub Statistics
+
+![GitHub Streak](https://streak-stats.demolab.com?user=kevinmendis-dev&theme=github-dark-blue&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kevinmendis-dev&layout=compact&theme=github_dark&hide_border=true)
 
 “Even if there is a one percent chance, sometimes that chance is good enough.”
