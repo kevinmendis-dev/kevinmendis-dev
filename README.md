@@ -1,12 +1,15 @@
 
-# Hi there, I'm Kevin 👋
+# Hey, I'm Kevin! 👋
 
-**Computer Science Undergraduate | Aspiring AI/ML Engineer**
+**Computer Science Undergraduate | Curious Mind | Problem Solver**
 
-🎓 Informatics Institute of Technology | University of Westminster  
-📍 Sri Lanka  
-🤖 Interested in Software Engineering, Machine Learning & IOT 
-🌱 Currently learning and building intelligent software solutions  
+I'm passionate about exploring technology, solving real-world problems, and building meaningful solutions. Currently exploring Machine Learning, Software Engineering and IoT while continuously expanding my knowledge.
+
+> 🎓 BSc (Hons) Computer Science  
+> 🏫 Informatics Institute of Technology | University of Westminster  
+> 📍 Sri Lanka  
+> 💡 Driven by curiosity and a passion for problem-solving  
+
 
 ![Profile Views](https://komarev.com/ghpvc/?username=kevinmendis-dev&color=brightgreen&style=flat&label=Profile%20views)
 
@@ -30,4 +33,4 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kevinmendis-dev&show_icons=true&include_all_commits=false&theme=github_dark&hide_border=true)
 
-*Consistency over perfection. Progress over excuses.*
+“Even if there is a one percent chance, sometimes that chance is good enough.”
