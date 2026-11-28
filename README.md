@@ -3,7 +3,6 @@
 
 **Computer Science Undergraduate | Curious Mind | Problem Solver**
 
-I'm passionate about exploring technology, solving real-world problems, and building meaningful solutions. Currently exploring Machine Learning, Software Engineering and IoT while continuously expanding my knowledge.
 
 > 🎓 BSc (Hons) Computer Science  
 > 🏫 Informatics Institute of Technology | University of Westminster  
