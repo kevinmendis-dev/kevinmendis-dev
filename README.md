@@ -31,6 +31,6 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=kevinmendis-dev&theme=github-dark-blue&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kevinmendis-dev&layout=compact&theme=github_dark&hide_border=true)
+
 
 “Even if there is a one percent chance, sometimes that chance is good enough.”
