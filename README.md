@@ -1,36 +1,77 @@
+# `kevinmendis-dev` — Developer Profile
 
-# Hey, I'm Kevin! 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=900&color=C4B5FD&center=true&vCenter=true&width=480&lines=Computer+Science+Undergraduate;Software+%7C+AI+%7C+Problem+Solving;Building+ideas+into+reality." />
+</p>
 
-**Computer Science Undergraduate | Curious Mind | Problem Solver**
+```yaml
+profile:
+  name: Kevin Mendis
+  degree: BSc (Hons) Computer Science
+  university: University of Westminster
+  location: Sri Lanka
 
+  interests:
+    - Software Engineering
+    - Artificial Intelligence
+    - Problem Solving
+    - Emerging Technologies
+```
 
-> 🎓 BSc (Hons) Computer Science  
-> 🏫 Informatics Institute of Technology | University of Westminster  
-> 📍 Sri Lanka  
-> 💡 Driven by curiosity and a passion for problem-solving  
+### `01 / TECH ARSENAL`
 
+**Languages**
 
-![Profile Views](https://komarev.com/ghpvc/?username=kevinmendis-dev&color=brightgreen&style=flat&label=Profile%20views)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark" />
+</p>
 
-## 💻 Tech Stack
+**Frontend & Backend**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,spring&theme=dark" />
+</p>
 
+**Database & Developer Tools**
 
-## 📊 GitHub Statistics
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,postman,idea,vscode&theme=dark" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=kevinmendis-dev&theme=github-dark-blue&hide_border=true)
+### `02 / CONTRIBUTION MATRIX`
 
+<p align="center">
+  <img width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=kevinmendis-dev&bg_color=0D0B14&color=C4B5FD&line=8B5CF6&point=D8B4FE&area=true&area_color=4C1D95&title_color=DDD6FE&hide_border=true&custom_title=Contribution%20Activity"
+  />
+</p>
 
+<p align="center">
+  <img
+    src="https://gh-heat.anishroy.com/api/kevinmendis-dev/svg?theme=purple&darkMode=true"
+    width="100%"
+    alt="GitHub contribution calendar"
+  />
+</p>
 
-“Even if there is a one percent chance, sometimes that chance is good enough.”
+### `03 / ESTABLISH CONNECTION`
+
+<p align="center">
+  <a href="https://github.com/kevinmendis-dev">
+    <img src="https://img.shields.io/badge/GitHub-1A1425?style=for-the-badge&logo=github&logoColor=D8B4FE" />
+  </a>
+  <a href="https://linkedin.com/in/kevin-Mendis">
+    <img src="https://img.shields.io/badge/LinkedIn-2E1A47?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" />
+  </a>
+  <a href="https://instagram.com/_ksa.m_">
+    <img src="https://img.shields.io/badge/Instagram-4C1D55?style=for-the-badge&logo=instagram&logoColor=E9D5FF" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kevinmendis-dev&style=flat-square&color=8B5CF6&label=SYSTEM+VISITORS" />
+</p>
+
+<p align="center">
+  <sub><i>Stay curious. Keep building.</i></sub>
+</p>
