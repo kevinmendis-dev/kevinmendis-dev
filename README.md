@@ -20,31 +20,26 @@ profile:
 
 ### `01 / TECH ARSENAL`
 
-**Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark" />
-</p>
 
-**Frontend & Backend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,spring&theme=dark" />
-</p>
-
-**Database & Developer Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,postman,idea,vscode&theme=dark" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-1A1028?style=for-the-badge&logo=python&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Java-1A1028?style=for-the-badge&logo=openjdk&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/HTML5-1A1028?style=for-the-badge&logo=html5&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/CSS3-1A1028?style=for-the-badge&logo=css3&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/JavaScript-1A1028?style=for-the-badge&logo=javascript&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/TypeScript-1A1028?style=for-the-badge&logo=typescript&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/React-1A1028?style=for-the-badge&logo=react&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Spring_Boot-1A1028?style=for-the-badge&logo=springboot&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/MySQL-1A1028?style=for-the-badge&logo=mysql&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Git-1A1028?style=for-the-badge&logo=git&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/GitHub-1A1028?style=for-the-badge&logo=github&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/Postman-1A1028?style=for-the-badge&logo=postman&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-1A1028?style=for-the-badge&logo=intellijidea&logoColor=C4B5FD" />
+  <img src="https://img.shields.io/badge/VS_Code-1A1028?style=for-the-badge&logo=visualstudiocode&logoColor=C4B5FD" />
 </p>
 
 ### `02 / CONTRIBUTION MATRIX`
-
-<p align="center">
-  <img width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=kevinmendis-dev&bg_color=0D0B14&color=C4B5FD&line=8B5CF6&point=D8B4FE&area=true&area_color=4C1D95&title_color=DDD6FE&hide_border=true&custom_title=Contribution%20Activity"
-  />
-</p>
 
 <p align="center">
   <img
